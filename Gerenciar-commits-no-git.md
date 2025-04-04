@@ -6,6 +6,9 @@ git add .
 
 git commit -m "nova alteração no arquivo.txt"
 
+VALIDAR QUE O COMMIT FOI CRIADO
+git log --oneline
+
 COMMITAR DIRETAMENTE SEM PRECISAR PASSAR PELO STAGE AREA (CAUTION)
 
 git commit -a -m "commit rápido para o arquivo.txt"
